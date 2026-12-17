@@ -79,4 +79,9 @@ pytest
 
 ## About
 
-Learning project by Clàudia Pàmies (UAB). Feedback and suggestions are welcome, so feel free to open an issue.
+Learning project by Clàudia Pàmies (UAB). This repo comes from a personal-deleted repo
+which was created three years ago and was, honestly, pretty bad. I'm having free time now so
+I decided to redo the whole thing and hopefully improve its work as well by adding new functionalities and, maybe someday,
+a graphic interface as well to make it as user-friendly a possible.
+
+Feedback and suggestions are more than welcome, so feel free to open an issue. :)
